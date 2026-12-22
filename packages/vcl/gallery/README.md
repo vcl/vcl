@@ -59,3 +59,33 @@ With single item and thumbnail bar.
 - `$gallery-initial-buttons-opacity`
 - `$gallery-thumbnail-selected-border-color`
 - `$gallery-thumbnail-hover-bg-color`
+
+## Framed thumbnails
+
+[Responsive thumbnail examples](/demo/example-framed.html)
+
+Add `framed` to `.gallery-thumbnails-host`. Use a native button with
+`type="button"` for each wrapper. Keep `selected` and `aria-pressed`
+synchronized when selection changes. Tab moves focus and Enter or Space
+activates a button. Native `disabled` removes it from the tab order.
+The examples show static selection states. Application code owns selection.
+
+Use `compact` for 4rem × 3rem buttons with tighter spacing, and `rounded`
+for 1rem corners. Set properties on the host to override these presets.
+The following names all start with `--gallery-thumbnail-`.
+
+| Suffix | Framed default |
+| --- | --- |
+| width / height | 7rem / 5rem including border and padding |
+| gap / padding | 0.75rem / 0.25rem |
+| border-width / border-radius | 0.125rem / 0.375rem |
+| border-color | `$gray-light-2` |
+| background-color | transparent |
+| selected-border-color | `$gallery-thumbnail-selected-border-color` |
+| hover-bg-color | `$gallery-thumbnail-hover-bg-color` |
+| focus-color | `$button-outline-focus-color` |
+| object-fit | contain |
+
+Match width and height for squares. Use a transparent border for a selection-only
+frame and `cover` for centered cropping. Horizontal and vertical strips share
+these settings. Constrain the parent height for vertical scrolling.
