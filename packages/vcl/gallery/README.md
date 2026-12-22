@@ -16,9 +16,15 @@ The inline styles are only added for display purposes and are not needed in the 
 
 ## Usage
 
-With single item and thumbnail bar.
+Add `framed` to the thumbnail host to display a border around each button.
+The second thumbnail below matches the displayed image.
 
-[thumbnails example](/demo/example-thumbnails.html)
+[Gallery with framed thumbnails](/demo/example-thumbnails.html)
+
+Omit `framed` for the default appearance. Compare the default, framed,
+compact and custom square thumbnails below.
+
+[Thumbnail variations](/demo/example-framed.html)
 
 ## Classes
 
@@ -45,6 +51,12 @@ With single item and thumbnail bar.
 ### For `gallery`
 - `navigation-buttons-on-hover`
 
+### For `gallery-thumbnails-host`
+
+- `framed` adds a padded border and centers the image.
+- `framed compact` reduces the button size and spacing.
+- `framed rounded` increases the corner radius.
+
 ### For `gallery-thumb-wrapper`
 
 - `selected`
@@ -61,8 +73,6 @@ With single item and thumbnail bar.
 - `$gallery-thumbnail-hover-bg-color`
 
 ## Framed thumbnails
-
-[Responsive thumbnail examples](/demo/example-framed.html)
 
 Add `framed` to `.gallery-thumbnails-host`. Use a native button with
 `type="button"` for each wrapper. Keep `selected` and `aria-pressed`
