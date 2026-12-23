@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [3.5.0](https://github.com/vcl/vcl/compare/v3.4.3...v3.5.0) (2026-12-23)
+
+### Features
+
+* **gallery:** Add customizable framed thumbnail buttons and examples.
+
+### Bug Fixes
+
+* **theme:** Support modern Sass color spaces in focus outline shadows.
+* **restore-theme:** Correct the hexadecimal values for the two lightest brand accent colors.
+* **demos:** Improve ARIA labels and other accessibility markup across component examples.
+
 # [3.4.0](https://github.com/vcl/vcl/compare/v3.2.0...v3.4.0) (2025-10-26)
 
 
