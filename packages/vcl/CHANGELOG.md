@@ -11,6 +11,7 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 ### Bug Fixes
 
+* **gallery:** Remove the rule hiding navigation buttons on small screens and dim enabled button icons on hover.
 * **theme:** Support modern Sass color spaces in focus outline shadows.
 * **restore-theme:** Correct the hexadecimal values for the two lightest brand accent colors.
 * **demos:** Improve ARIA labels and other accessibility markup across component examples.

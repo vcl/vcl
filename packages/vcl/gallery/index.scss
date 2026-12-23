@@ -102,6 +102,10 @@
         font-size: 3em;
       }
 
+      &:enabled:hover .icon {
+        opacity: 0.5;
+      }
+
       &:hover {
         opacity: 1;
         display: block;
@@ -304,14 +308,5 @@
         }
       }
     }
-  }
-}
-
-/* test release */
-
-@media only screen and (max-width: 600px) {
-  .gallery-next-button,
-  .gallery-prev-button {
-    display: none;
   }
 }
